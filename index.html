@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="logo">
+            <!-- Spotify Logo Placeholder -->
+            <span class="logo-icon">&#9835;</span>
+            <span class="logo-text">Spotify</span>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="active"><span class="nav-icon">🏠</span> Home</li>
+                <li><span class="nav-icon">🔍</span> Search</li>
+                <li><span class="nav-icon">📚</span> Your Library</li>
+            </ul>
+            <div class="sidebar-actions">
+                <div class="action"><span class="nav-icon">＋</span> Create Playlist</div>
+                <div class="action"><span class="nav-icon">❤️</span> Liked Songs</div>
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Header (Top Bar) -->
+        <header class="main-header">
+            <div class="header-left">
+                <button class="nav-btn">&#8592;</button>
+                <button class="nav-btn">&#8594;</button>
+            </div>
+            <div class="header-right">
+                <button class="upgrade-btn">Upgrade</button>
+                <button class="notif-btn">🔔</button>
+                <div class="profile">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User" class="profile-img">
+                    <span class="profile-name">User</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- Hero / Highlight Section -->
+            <section class="hero">
+                <div class="hero-bg"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title">Featured Playlist</h1>
+                    <p class="hero-desc">The best hits, handpicked for you. Enjoy the vibe!</p>
+                    <button class="play-btn">Play</button>
+                </div>
+            </section>
+
+            <!-- Playlist/Album Sections -->
+            <section class="playlist-section">
+                <h2>Recently Played</h2>
+                <div class="playlist-row">
+                    <!-- Playlist Cards -->
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://via.placeholder.com/150" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Chill Vibes</span>
+                            <span class="card-subtitle">Playlist • User</span>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://via.placeholder.com/150" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Top Hits</span>
+                            <span class="card-subtitle">Album • Artist</span>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://via.placeholder.com/150" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Morning Boost</span>
+                            <span class="card-subtitle">Playlist • User</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="playlist-section">
+                <h2>Made For You</h2>
+                <div class="playlist-row">
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.v13hCUALROLF3r7a5Ap1fwHaHa?pid=Api&P=0&h=180" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Daily Mix 1</span>
+                            <span class="card-subtitle">Playlist • User</span>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://via.placeholder.com/150" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Daily Mix 2</span>
+                            <span class="card-subtitle">Playlist • User</span>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://via.placeholder.com/150" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Daily Mix 3</span>
+                            <span class="card-subtitle">Playlist • User</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="playlist-section">
+                <h2>Top Mixes</h2>
+                <div class="playlist-row">
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://via.placeholder.com/150" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Workout Mix</span>
+                            <span class="card-subtitle">Playlist • User</span>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://via.placeholder.com/150" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Party Mix</span>
+                            <span class="card-subtitle">Playlist • User</span>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://via.placeholder.com/150" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Focus Mix</span>
+                            <span class="card-subtitle">Playlist • User</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="playlist-section">
+                <h2>Popular Albums</h2>
+                <div class="playlist-row">
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://via.placeholder.com/150" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Album 1</span>
+                            <span class="card-subtitle">Artist 1</span>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://via.placeholder.com/150" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Album 2</span>
+                            <span class="card-subtitle">Artist 2</span>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="card-img">
+                            <img src="https://via.placeholder.com/150" alt="Album Cover">
+                            <div class="card-play"><span>▶</span></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-title">Album 3</span>
+                            <span class="card-subtitle">Artist 3</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Music Player Footer -->
+    <footer class="music-player">
+        <div class="player-left">
+            <img src="https://via.placeholder.com/50" alt="Song Thumbnail" class="player-thumb">
+            <div class="player-song">
+                <span class="song-title">Song Title</span>
+                <span class="song-artist">Artist Name</span>
+            </div>
+        </div>
+        <div class="player-center">
+            <div class="player-controls">
+                <button class="player-btn">⏮</button>
+                <button class="player-btn play">▶</button>
+                <button class="player-btn">⏭</button>
+            </div>
+            <div class="player-progress">
+                <span class="progress-time">0:00</span>
+                <div class="progress-bar">
+                    <div class="progress"></div>
+                </div>
+                <span class="progress-time">3:45</span>
+            </div>
+        </div>
+        <div class="player-right">
+            <button class="player-btn">🔊</button>
+            <input type="range" class="volume-slider" min="0" max="100" value="50">
+            <button class="player-btn">⚙️</button>
+        </div>
+    </footer>
+
+    <!-- Footer Links -->
+    <footer class="site-footer">
+        <div class="footer-links">
+            <a href="#">About</a>
+            <a href="#">Premium</a>
+            <a href="#">Support</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+        </div>
+        <div class="footer-copy">&copy; 2025 Spotify Clone. All rights reserved.</div>
+    </footer>
+</body>
+</html>
